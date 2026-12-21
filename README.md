@@ -14,11 +14,9 @@ ETL 작업의 성공 및 실패 현황과 실행시간을 분석하고,
 
 ## 2. 개발 환경
 
-- Python 3.5.4
-- Pandas
-- VS Code
-- Git
-
+- 개발 환경: Python 3.5.4, Pandas, VS Code
+- 버전 관리 및 공유: Git, GitHub
+  
 ## 3. 주요 기능
 
 ### 데이터 수집
