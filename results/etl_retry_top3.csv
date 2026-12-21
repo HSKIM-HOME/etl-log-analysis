@@ -1,0 +1,4 @@
+﻿job_name,status,execution_time,retry_count,execution_date
+EDW03,FAILED,250.0,3.0,2026-12-18
+CDW02,FAILED,45.0,2.0,2026-12-18
+EDW02,SUCCESS,90.0,1.0,2026-12-18

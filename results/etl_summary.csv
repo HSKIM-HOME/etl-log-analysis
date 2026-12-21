@@ -1,0 +1,3 @@
+﻿status,count,mean,max,min
+FAILED,2,147.5,250.0,45.0
+SUCCESS,6,120.0,180.0,60.0
