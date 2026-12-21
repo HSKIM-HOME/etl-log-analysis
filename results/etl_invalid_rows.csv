@@ -1,3 +1,4 @@
-﻿job_name,status,execution_time,retry_count,execution_date
-EDW05,FAILED,,2.0,2026-12-19
-EDW06,SUCCESS,110.0,,2026-12-20
+﻿job_name,status,execution_time,retry_count,execution_date,execution_time_raw,retry_count_raw,error_reason
+EDW04,,100.0,1.0,2026-12-19,100,1,status_missing
+EDW05,FAILED,,2.0,2026-12-19,오류,2,execution_time_not_numeric
+EDW06,SUCCESS,110.0,,2026-12-20,110,오류,retry_count_not_numeric
